@@ -1,0 +1,14 @@
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\bin\Debug\net8.0\Kutuphane_Yoneticisi.exe
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\bin\Debug\net8.0\Kutuphane_Yoneticisi.deps.json
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\bin\Debug\net8.0\Kutuphane_Yoneticisi.runtimeconfig.json
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\bin\Debug\net8.0\Kutuphane_Yoneticisi.dll
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\bin\Debug\net8.0\Kutuphane_Yoneticisi.pdb
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\obj\Debug\net8.0\Kutuphane_Yoneticisi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\obj\Debug\net8.0\Kutuphane_Yoneticisi.AssemblyInfoInputs.cache
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\obj\Debug\net8.0\Kutuphane_Yoneticisi.AssemblyInfo.cs
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\obj\Debug\net8.0\Kutuphane_Yoneticisi.csproj.CoreCompileInputs.cache
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\obj\Debug\net8.0\Kutuphane_Yoneticisi.dll
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\obj\Debug\net8.0\refint\Kutuphane_Yoneticisi.dll
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\obj\Debug\net8.0\Kutuphane_Yoneticisi.pdb
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\obj\Debug\net8.0\Kutuphane_Yoneticisi.genruntimeconfig.cache
+C:\Users\Hale Gül Çevik\Desktop\Kodlama\visual studio kodları\Kutuphane_Yoneticisi\Kutuphane_Yoneticisi\obj\Debug\net8.0\ref\Kutuphane_Yoneticisi.dll
